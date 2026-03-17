@@ -1,0 +1,10 @@
+[project]
+name = "dosudebka-llm"
+version = "0.1.0"
+description = "https://ods.ai/projects/dosudebka_rf"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django-environ==0.13.0",
+    "openai==2.24.0",
+]
